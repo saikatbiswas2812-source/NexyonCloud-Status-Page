@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:36:12.827Z",
+  "updatedAt": "2026-12-08T20:51:33.861Z",
   "checkIntervalMinutes": 5,
   "services": [
     {
@@ -20,15 +20,15 @@
       "id": "paid-panel",
       "name": "Paid Panel",
       "description": "Premium hosting control panel",
-      "status": "operational",
+      "status": "outage",
       "monitored": true,
-      "responseMs": 1131,
-      "httpStatus": 200,
-      "detail": "HTTP 200",
-      "lastCheckAt": "2026-12-08T08:36:12.827Z",
-      "uptime24h": 100,
-      "uptime7d": 100,
-      "uptime30d": 42.86
+      "responseMs": 95,
+      "httpStatus": 403,
+      "detail": "HTTP 403",
+      "lastCheckAt": "2026-12-08T20:51:33.861Z",
+      "uptime24h": 66.67,
+      "uptime7d": 93.75,
+      "uptime30d": 41.86
     },
     {
       "id": "vps-panel",
@@ -74,6 +74,13 @@
     }
   ],
   "incidents": [
+    {
+      "title": "Paid Panel is down",
+      "message": "Automated health check failed: HTTP 403.",
+      "serviceName": "Paid Panel",
+      "status": "investigating",
+      "time": "2026-12-08T20:51:33.861Z"
+    },
     {
       "title": "Paid Panel recovered",
       "message": "Automated health check succeeded in 2293 ms.",
@@ -293,6 +300,11 @@
         "at": "2026-12-08T08:36:12.827Z",
         "ok": 1,
         "ms": 1131
+      },
+      {
+        "at": "2026-12-08T20:51:33.861Z",
+        "ok": 0,
+        "ms": 95
       }
     ]
   }

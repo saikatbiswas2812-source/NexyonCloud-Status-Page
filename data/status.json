@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:40:39.885Z",
+  "updatedAt": "2026-12-17T22:31:17.969Z",
   "checkIntervalMinutes": 5,
   "services": [
     {
@@ -22,13 +22,13 @@
       "description": "Premium hosting control panel",
       "status": "outage",
       "monitored": true,
-      "responseMs": 200,
+      "responseMs": 187,
       "httpStatus": 403,
       "detail": "HTTP 403",
-      "lastCheckAt": "2026-12-17T18:40:39.885Z",
+      "lastCheckAt": "2026-12-17T22:31:17.969Z",
       "uptime24h": 0,
-      "uptime7d": 7.14,
-      "uptime30d": 31.67
+      "uptime7d": 6.67,
+      "uptime30d": 31.15
     },
     {
       "id": "vps-panel",
@@ -404,6 +404,11 @@
         "at": "2026-12-17T18:40:39.885Z",
         "ok": 0,
         "ms": 200
+      },
+      {
+        "at": "2026-12-17T22:31:17.969Z",
+        "ok": 0,
+        "ms": 187
       }
     ]
   }

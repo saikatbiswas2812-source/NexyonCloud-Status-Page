@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:55:17.096Z",
+  "updatedAt": "2026-12-20T22:11:34.489Z",
   "checkIntervalMinutes": 5,
   "services": [
     {
@@ -25,10 +25,10 @@
       "responseMs": 86,
       "httpStatus": 403,
       "detail": "HTTP 403",
-      "lastCheckAt": "2026-12-20T18:55:17.096Z",
+      "lastCheckAt": "2026-12-20T22:11:34.489Z",
       "uptime24h": 0,
-      "uptime7d": 4,
-      "uptime30d": 26.32
+      "uptime7d": 3.85,
+      "uptime30d": 25.97
     },
     {
       "id": "vps-panel",
@@ -496,6 +496,11 @@
       },
       {
         "at": "2026-12-20T18:55:17.096Z",
+        "ok": 0,
+        "ms": 86
+      },
+      {
+        "at": "2026-12-20T22:11:34.489Z",
         "ok": 0,
         "ms": 86
       }

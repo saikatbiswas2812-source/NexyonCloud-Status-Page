@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:39:07.500Z",
+  "updatedAt": "2026-12-27T15:40:24.918Z",
   "checkIntervalMinutes": 5,
   "services": [
     {
@@ -22,10 +22,10 @@
       "description": "Premium hosting control panel",
       "status": "outage",
       "monitored": true,
-      "responseMs": 93,
+      "responseMs": 79,
       "httpStatus": 403,
       "detail": "HTTP 403",
-      "lastCheckAt": "2026-12-27T08:39:07.500Z",
+      "lastCheckAt": "2026-12-27T15:40:24.918Z",
       "uptime24h": 0,
       "uptime7d": 0,
       "uptime30d": 22.47
@@ -119,11 +119,6 @@
   ],
   "history": {
     "paid-panel": [
-      {
-        "at": "2026-11-27T13:48:19.208Z",
-        "ok": 0,
-        "ms": 91
-      },
       {
         "at": "2026-11-27T22:24:08.974Z",
         "ok": 0,
@@ -563,6 +558,11 @@
         "at": "2026-12-27T08:39:07.500Z",
         "ok": 0,
         "ms": 93
+      },
+      {
+        "at": "2026-12-27T15:40:24.918Z",
+        "ok": 0,
+        "ms": 79
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:34:29.275Z",
+  "updatedAt": "2026-12-31T18:08:47.009Z",
   "checkIntervalMinutes": 5,
   "services": [
     {
@@ -22,13 +22,13 @@
       "description": "Premium hosting control panel",
       "status": "outage",
       "monitored": true,
-      "responseMs": 116,
-      "httpStatus": 403,
-      "detail": "HTTP 403",
-      "lastCheckAt": "2026-12-31T10:34:29.275Z",
+      "responseMs": null,
+      "httpStatus": null,
+      "detail": "getaddrinfo ENOTFOUND gp.nexyoncloud.fun",
+      "lastCheckAt": "2026-12-31T18:08:47.009Z",
       "uptime24h": 0,
       "uptime7d": 0,
-      "uptime30d": 19.35
+      "uptime30d": 18.28
     },
     {
       "id": "vps-panel",
@@ -119,11 +119,6 @@
   ],
   "history": {
     "paid-panel": [
-      {
-        "at": "2026-12-01T10:48:54.759Z",
-        "ok": 1,
-        "ms": 1681
-      },
       {
         "at": "2026-12-02T08:19:26.369Z",
         "ok": 1,
@@ -583,6 +578,11 @@
         "at": "2026-12-31T10:34:29.275Z",
         "ok": 0,
         "ms": 116
+      },
+      {
+        "at": "2026-12-31T18:08:47.009Z",
+        "ok": 0,
+        "ms": null
       }
     ]
   }

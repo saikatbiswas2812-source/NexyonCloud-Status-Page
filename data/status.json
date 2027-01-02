@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:30:59.233Z",
+  "updatedAt": "2027-01-02T01:34:33.894Z",
   "checkIntervalMinutes": 5,
   "services": [
     {
@@ -25,10 +25,10 @@
       "responseMs": null,
       "httpStatus": null,
       "detail": "getaddrinfo ENOTFOUND gp.nexyoncloud.fun",
-      "lastCheckAt": "2027-01-01T20:30:59.233Z",
+      "lastCheckAt": "2027-01-02T01:34:33.894Z",
       "uptime24h": 0,
       "uptime7d": 0,
-      "uptime30d": 16.67
+      "uptime30d": 16.49
     },
     {
       "id": "vps-panel",
@@ -596,6 +596,11 @@
       },
       {
         "at": "2027-01-01T20:30:59.233Z",
+        "ok": 0,
+        "ms": null
+      },
+      {
+        "at": "2027-01-02T01:34:33.894Z",
         "ok": 0,
         "ms": null
       }
